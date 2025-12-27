@@ -1,0 +1,22 @@
+name: book_tracker
+description: Book Tracker Flutter App
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.1.2
+  http: ^1.2.1
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
